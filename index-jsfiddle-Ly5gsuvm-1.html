@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>сайт</title>
+
+  <style>
+    
+  </style>
+
+  
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Світ роботів: види та застосування</title>
+    <!-- Підключення Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Шрифт Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+            color: #1e293b;
+        }
+        /* Активний пункт меню при прокручуванні */
+        .nav-link.active {
+            background-color: #0284c7;
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+        }
+        /* Адаптивний контейнер для YouTube 16:9 */
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- 1. ГОРИЩЕ (<header>) ТА НАВІГАЦІЙНА ПАНЕЛЬ (<nav>) -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <!-- Назва сайту та підзаголовок -->
+                <div class="flex items-start sm:items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-sky-600 text-white flex items-center justify-center shrink-0 shadow-md shadow-sky-600/20">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <p class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight leading-snug">
+                            Світ роботів: види та застосування
+                        </p>
+                        <p class="text-xs sm:text-sm text-slate-500">
+                            Навчальний вебпроєкт про сучасну робототехніку та автоматизацію
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Навігаційна панель (<nav>) -->
+                <nav aria-label="Навігація по статтях" class="flex flex-wrap items-center gap-1.5 sm:gap-2 bg-slate-100 p-1.5 rounded-xl border border-slate-200/80">
+                    <a href="#industrial" data-target="industrial" class="nav-link active px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 hover:bg-white transition">
+                        Промислові
+                    </a>
+                    <a href="#domestic" data-target="domestic" class="nav-link px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 hover:bg-white transition">
+                        Побутові
+                    </a>
+                    <a href="#explorers" data-target="explorers" class="nav-link px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-700 hover:bg-white transition">
+                        Дослідники
+                    </a>
+                    <button id="open-code-btn" type="button" class="ml-auto sm:ml-1 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-slate-800 hover:bg-slate-900 text-white transition flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                        <span>HTML-код</span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. ОСНОВНИЙ ВМІСТ (<main>) -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+
+        <!-- Вступний блок із зацікавлюючим роликом з YouTube -->
+        <section aria-label="Відеоогляд сучасних роботів" class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="p-6 sm:p-8 border-b border-slate-100">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200 mb-3">
+                    <span class="w-2 h-2 rounded-full bg-sky-500"></span>
+                    Вступний відеоматеріал
+                </span>
+                <h2 class="text-xl sm:text-2xl font-bold text-slate-900">
+                    Як рухаються та працюють роботи нового покоління?
+                </h2>
+                <p class="text-sm sm:text-base text-slate-600 mt-1">
+                    Перегляньте демонстрацію можливостей антропоморфного робота Atlas від інженерної компанії Boston Dynamics перед ознайомленням зі статтями.
+                </p>
+            </div>
+
+            <!-- Вбудований YouTube iframe -->
+           <div class="bg-slate-900">
+    <div class="video-wrapper">
+        <iframe 
+            src="https://www.youtube.com/embed/I44_zbEwz_w?si=q7cwgKOnIM497ygu" 
+            title="Boston Dynamics — Знайомство з новим електричним роботом Atlas" 
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" 
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>
+            <div class="px-6 py-3.5 bg-slate-50 text-xs sm:text-sm text-slate-500 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <span>Відео: Демонстрація повністю електричного гуманоїдного робота Atlas (Boston Dynamics).</span>
+                <a href="https://www.youtube.com/watch?v=29ECwGXLWRg" target="_blank" rel="noopener noreferrer" class="text-sky-600 hover:underline font-medium shrink-0">
+                    Відкрити на YouTube ↗
+                </a>
+            </div>
+        </section>
+
+        <!-- СТАТТЯ 1 (<article id="industrial">) -->
+        <article id="industrial" class="scroll-mt-28 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                <!-- Текстова частина -->
+                <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-center">
+                    <div class="text-xs font-bold uppercase tracking-wider text-amber-600 mb-2">Стаття 1 • Автоматизація виробництва</div>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4 leading-tight">
+                        Промислові роботи
+                    </h1>
+                    <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+                        <p>
+                            <strong>Промислові роботи</strong> — це програмовані автоматичні маніпулятори, призначені для виконання складних, монотонних або небезпечних для людини виробничих операцій на заводах і фабриках. Найчастіше вони мають вигляд механічної «руки» з кількома рухомими суглобами, що дозволяє їм працювати з мікронною точністю.
+                        </p>
+                        <p>
+                            Такі роботи незамінні в автомобілебудуванні, електроніці та металургії. Вони виконують точкове й дугове зварювання кузовів, фарбування деталей у токсичних камерах, лазерне різання, сортування та швидкісне пакування готової продукції без перерв на відпочинок.
+                        </p>
+                        <p>
+                            Окремим сучасним напрямом є <em>коботи</em> (колаборативні роботи), оснащені чутливими датчиками дотику, які можуть безпечно працювати поруч із людьми на одному робочому місці.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Ілюстрація (<img>) -->
+                <div class="lg:col-span-5 bg-amber-50/60 border-t lg:border-t-0 lg:border-l border-slate-200/80 p-6 flex flex-col items-center justify-center">
+                    <figure class="w-full max-w-sm">
+                        <img 
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0GQQm8JczTr-SHvZDk-zKxirAeOHpEgI6VNZKw1bNqKl7xLnNm57nfVxg&s=10"
+                            alt="Ілюстрація промислового робота-маніпулятора на виробничій лінії"
+                            class="w-full h-auto rounded-xl shadow-sm border border-amber-200/70 bg-white"
+                        />
+                        <figcaption class="text-xs text-center text-slate-500 mt-3">
+                            Рис. 1. Шарнірний промисловий робот-маніпулятор у цеху.
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- СТАТТЯ 2 (<article id="domestic">) зі списком <ul> -->
+        <article id="domestic" class="scroll-mt-28 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                <!-- Ілюстрація (<img>) зліва на великих екранах -->
+                <div class="lg:col-span-5 order-2 lg:order-1 bg-sky-50/60 border-t lg:border-t-0 lg:border-r border-slate-200/80 p-6 flex flex-col items-center justify-center">
+                    <figure class="w-full max-w-sm">
+                        <img 
+                            src="https://cdn.citrus.ua/imgcache/size_800/uploads/shop/1/7/1720006693-opt-1033288-02.webp"
+                            alt="Ілюстрація побутового робота-пилососа з лазерним навігатором"
+                            class="w-full h-auto rounded-xl shadow-sm border border-sky-200/70 bg-white"
+                        />
+                        <figcaption class="text-xs text-center text-slate-500 mt-3">
+                            Рис. 2. Автономний робот-пилосос із системою лідар-навігації.
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <!-- Текстова частина зі списком <ul> -->
+                <div class="lg:col-span-7 order-1 lg:order-2 p-6 sm:p-8 flex flex-col justify-center">
+                    <div class="text-xs font-bold uppercase tracking-wider text-sky-600 mb-2">Стаття 2 • Технології для дому</div>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4 leading-tight">
+                        Побутові роботи
+                    </h1>
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
+                        <strong>Побутові роботи</strong> створені для того, щоб звільнити людину від рутинних домашніх справ і зробити побут комфортнішим. Завдяки вбудованим камерам, датчикам перешкод і лазерним далекомірам (лідарам) вони самостійно орієнтуються у приміщенні.
+                    </p>
+
+                    <!-- Обов'язковий маркований список <ul> -->
+                    <ul class="list-disc pl-5 space-y-2 text-slate-700 text-sm sm:text-base mb-4 bg-slate-50 p-4 rounded-xl border border-slate-200/70">
+                        <li><strong>Роботи-пилососи та мийники підлоги</strong> — автоматично будують карту кімнат, прибирають пил і самостійно повертаються на зарядну станцію.</li>
+                        <li><strong>Роботи-мийники вікон</strong> — утримуються на склі за допомогою вакуумного насоса та очищують фасади на великій висоті.</li>
+                        <li><strong>Роботи-газонокосарки</strong> — підтримують охайний вигляд газону на присадибній ділянці за заданим розкладом.</li>
+                        <li><strong>Розумні домашні асистенти</strong> — інтерактивні роботи з голосовим керуванням, які допомагають у навчанні, нагадують про справи та стежать за безпекою оселі.</li>
+                    </ul>
+
+                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Більшістю сучасних побутових роботів можна керувати дистанційно зі смартфона, налаштовуючи графік роботи навіть тоді, коли господарів немає вдома.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- СТАТТЯ 3 (<article id="explorers">) -->
+        <article id="explorers" class="scroll-mt-28 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                <!-- Текстова частина -->
+                <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-center">
+                    <div class="text-xs font-bold uppercase tracking-wider text-indigo-600 mb-2">Стаття 3 • Наука та безпека</div>
+                    <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4 leading-tight">
+                        Роботи-дослідники та рятувальники
+                    </h1>
+                    <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+                        <p>
+                            <strong>Роботи-дослідники та рятувальники</strong> вирушають туди, де перебування людини неможливе або становить смертельну небезпеку. У космосі автоматичні планетоходи — такі як марсоходи <em>Curiosity</em> та <em>Perseverance</em> — роками вивчають поверхню Червоної планети, аналізують склад ґрунту та шукають сліди води.
+                        </p>
+                        <p>
+                            На Землі глибоководні безпілотні апарати досліджують океанські западини під величезним тиском води, а спеціальні роботи-рятувальники за допомогою тепловізорів допомагають знаходити постраждалих під завалами після землетрусів чи пожеж.
+                        </p>
+                        <p>
+                            Надзвичайно важливу роль сьогодні відіграють також роботи-сапери, які дистанційно обстежують території та безпечно знешкоджують вибухонебезпечні предмети, зберігаючи життя фахівців.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Ілюстрація (<img>) -->
+                <div class="lg:col-span-5 bg-indigo-50/60 border-t lg:border-t-0 lg:border-l border-slate-200/80 p-6 flex flex-col items-center justify-center">
+                    <figure class="w-full max-w-sm">
+                        <img 
+                            src="https://universemagazine.com/wp-content/uploads/2024/01/nhmcsfjzegmywdd9tzcthf-scaled.jpg"
+                            alt="Ілюстрація космічного марсохода, що досліджує поверхню Марса"
+                            class="w-full h-auto rounded-xl shadow-sm border border-indigo-200/70 bg-indigo-950"
+                        />
+                        <figcaption class="text-xs text-center text-slate-500 mt-3">
+                            Рис. 3. Автономний планетохід для дослідження поверхні Марса.
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- 3. ПІДВАЛ (<footer>) -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-auto">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm">
+            <p class="font-medium text-white">
+                Автор сторінки: Учень / Розробник навчального проєкту з інформатики
+            </p>
+            <p class="text-slate-400">
+                &copy; 2026 Світ роботів: види та застосування. Усі права захищено.
+            </p>
+        </div>
+    </footer>
+
+    <!-- МОДАЛЬНЕ ВІКНО З ЧИСТИМ HTML-КОДОМ ДЛЯ JSFIDDLE -->
+    <div id="code-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl max-w-3xl w-full p-6 shadow-2xl border border-slate-200 flex flex-col max-h-[90vh]">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-200">
+                <div>
+                    <h3 class="text-lg sm:text-xl font-bold text-slate-900">Чистий HTML-код шаблону для JSFiddle</h3>
+                    <p class="text-xs sm:text-sm text-slate-500">Містить усі обов'язкові теги: header, nav, main, iframe, 3 article, h1, p, img, ul, footer.</p>
+                </div>
+                <button id="close-code-btn" type="button" aria-label="Закрити" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100 hover:text-slate-800">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <div class="my-4 overflow-auto bg-slate-900 text-sky-300 p-4 rounded-xl text-xs font-mono leading-relaxed flex-1">
+                <pre id="template-code-block" class="whitespace-pre-wrap break-words"></pre>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pt-2">
+                <span id="copy-status" class="text-xs font-semibold text-emerald-600 opacity-0 transition-opacity">
+                    ✓ Код скопійовано до буфера обміну!
+                </span>
+                <div class="flex gap-2">
+                    <button id="copy-code-btn" type="button" class="px-4 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-sm font-semibold transition">
+                        Скопіювати код
+                    </button>
+                    <button id="close-code-btn-bottom" type="button" class="px-4 py-2 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 text-sm font-semibold transition">
+                        Закрити
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 1. Підсвічування активного посилання в навігаційній панелі під час прокручування
+        const articles = document.querySelectorAll('main article');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let currentId = '';
+            articles.forEach(article => {
+                const top = article.offsetTop - 150;
+                if (window.scrollY >= top) {
+                    currentId = article.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('data-target') === currentId) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // 2. Генерація чистого навчального HTML-коду для копіювання у JSFiddle
+        const cleanJsfiddleHtml = `<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Світ роботів: види та застосування</title>
+</head>
+<body>
+
+    <!-- Горище сайту та навігаційна панель -->
+    <header>
+        <h1>Світ роботів: види та застосування</h1>
+        <p>Навчальний вебпроєкт про сучасну робототехніку та автоматизацію</p>
+        <nav>
+            <a href="#industrial">Промислові роботи</a> |
+            <a href="#domestic">Побутові роботи</a> |
+            <a href="#explorers">Роботи-дослідники та рятувальники</a>
+        </nav>
+    </header>
+
+    <!-- Основний вміст сторінки -->
+    <main>
+        <!-- Зацікавлюючий ролик з YouTube -->
+        <section>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/29ECwGXLWRg" title="Сучасний робот Atlas" frameborder="0" allowfullscreen></iframe>
+        </section>
+
+        <!-- Стаття 1 -->
+        <article id="industrial">
+            <h1>Промислові роботи</h1>
+            <p>Промислові роботи — це програмовані автоматичні маніпулятори, призначені для виконання складних або монотонних виробничих операцій на заводах.</p>
+            <p>Вони виконують зварювання кузовів автомобілів, фарбування деталей, сортування та швидкісне пакування продукції без перерв на відпочинок.</p>
+            <img src="https://placehold.co/600x350/fef3c7/92400e?text=Промисловий+робот" alt="Промисловий робот">
+        </article>
+
+        <!-- Стаття 2 зі списком ul -->
+        <article id="domestic">
+            <h1>Побутові роботи</h1>
+            <p>Побутові роботи створені для того, щоб звільнити людину від рутинних домашніх справ і зробити побут комфортнішим:</p>
+            <ul>
+                <li>Роботи-пилососи та мийники підлоги</li>
+                <li>Роботи-мийники вікон</li>
+                <li>Роботи-газонокосарки</li>
+                <li>Розумні домашні роботи-помічники</li>
+            </ul>
+            <p>Більшістю сучасних побутових роботів можна керувати дистанційно зі смартфона за заданим розкладом.</p>
+            <img src="https://placehold.co/600x350/e0f2fe/075985?text=Побутовий+робот" alt="Побутовий робот">
+        </article>
+
+        <!-- Стаття 3 -->
+        <article id="explorers">
+            <h1>Роботи-дослідники та рятувальники</h1>
+            <p>Роботи-дослідники вирушають туди, де перебування людини неможливе або небезпечне. Марсоходи роками вивчають поверхню Червоної планети.</p>
+            <p>Підводні дрони досліджують океанські глибини, а роботи-рятувальники та сапери допомагають шукати людей під завалами й розміновувати території.</p>
+            <img src="https://placehold.co/600x350/e0e7ff/3730a3?text=Робот-дослідник" alt="Робот-дослідник">
+        </article>
+    </main>
+
+    <!-- Підвал сторінки -->
+    <footer>
+        <p>Автор сторінки: Учень • &copy; 2026 Світ роботів</p>
+    </footer>
+
+</body>
+</html>`;
+
+        const codeModal = document.getElementById('code-modal');
+        const codeBlock = document.getElementById('template-code-block');
+        const openCodeBtn = document.getElementById('open-code-btn');
+        const closeCodeBtns = [document.getElementById('close-code-btn'), document.getElementById('close-code-btn-bottom')];
+        const copyCodeBtn = document.getElementById('copy-code-btn');
+        const copyStatus = document.getElementById('copy-status');
+
+        codeBlock.textContent = cleanJsfiddleHtml;
+
+        openCodeBtn.addEventListener('click', () => {
+            codeModal.classList.remove('hidden');
+            codeModal.classList.add('flex');
+        });
+
+        closeCodeBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                codeModal.classList.add('hidden');
+                codeModal.classList.remove('flex');
+            });
+        });
+
+        codeModal.addEventListener('click', (e) => {
+            if (e.target === codeModal) {
+                codeModal.classList.add('hidden');
+                codeModal.classList.remove('flex');
+            }
+        });
+
+        copyCodeBtn.addEventListener('click', () => {
+            const textarea = document.createElement('textarea');
+            textarea.value = cleanJsfiddleHtml;
+            document.body.appendChild(textarea);
+            textarea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textarea);
+
+            copyStatus.classList.remove('opacity-0');
+            setTimeout(() => {
+                copyStatus.classList.add('opacity-0');
+            }, 2500);
+        });
+    </script>
+</body>
+</html>
+
+  <script>
+    
+  </script>
+</body>
+</html>
